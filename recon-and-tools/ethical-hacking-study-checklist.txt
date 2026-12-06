@@ -1,0 +1,52 @@
+Ethical Hacking Study Checklist
+1. Reconnaissance & Information Gathering
+Practice Google‑fu search operators.
+
+Use Wappalyzer for tech stack profiling.
+
+Confirm subdomains with tools like Assetfinder.
+
+Always capture screenshots/logs as evidence.
+
+2. Vulnerability Testing
+SQL Injection basics (manual + automated).
+
+XSS (cross‑site scripting) detection.
+
+Server misconfigurations & logging weaknesses.
+
+Defensive coding practices.
+
+3. Exploitation & Proof
+Document every exploit attempt with tool outputs.
+
+Validate IPs/domains with ping, nslookup, etc.
+
+Avoid speculative claims—show verifiable results.
+
+4. Incident Response Workflow
+Detection: Identify breach indicators.
+
+Containment: Isolate affected systems.
+
+Eradication: Remove malicious artifacts.
+
+Recovery: Restore services securely.
+
+Lessons Learned: Document and improve.
+
+5. Forensics & Post‑Attack Analysis
+Collect logs and artifacts systematically.
+
+Chain of custody principles.
+
+Basic forensic imaging and analysis.
+
+Reporting findings clearly.
+
+6. Professional Practice
+Ethical guidelines: consent, legality, documentation.
+
+Structured reporting: executive summary + technical detail.
+
+Evidence‑based communication (screenshots, logs, hashes).

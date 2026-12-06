@@ -1,0 +1,67 @@
+Hashing
+
+One‑way process → converts data into a fixed‑size hash value.
+
+Used for data integrity, password storage, indexing.
+
+Cannot be reversed.
+
+Examples: SHA‑256, MD5.
+
+Properties: fixed length, deterministic (same input → same hash), irreversible, minimal info about input.
+
+Encryption
+
+Two‑way process → plaintext → ciphertext (scrambled), reversible with a key.
+
+Used for confidentiality of data.
+
+Requires key management.
+
+Output size matches input size.
+
+⚡ Differences Between Hashing & Encryption
+Purpose → Hashing = representation; Encryption = confidentiality.
+
+Reversibility → Hashing = one‑way; Encryption = reversible with key.
+
+Key management → Hashing = no key; Encryption = requires secret key.
+
+Output size → Hashing = fixed; Encryption = same as input.
+
+🔐 Password Hashing
+Core of secure systems → prevents leaked passwords from being readable.
+
+Example: RockYou2021 leak showed why hashing is critical.
+
+Collisions: rare but possible when two inputs produce same hash.
+
+Salting: adds random string to password before hashing → prevents rainbow/dictionary attacks.
+
+Cracking techniques:
+
+Dictionary attacks → tries common words/passwords.
+
+Rainbow attacks → uses substitutions (e.g., “O” → “0”).
+
+Brute force → tries all possible combinations; very slow for long/complex passwords.
+
+📊 Hashing in Practice
+Data retrieval → Hash tables use hash codes for fast lookup.
+
+Digital signatures → Hashing ensures authenticity by comparing message digests.
+
+Python example → Using hashlib with SHA‑256 to hash strings.
+
+python
+import hashlib
+
+def string_hasher(input_string):
+    """Hashes input string with SHA-256."""
+    return hashlib.sha256(input_string.encode()).hexdigest()
+
+print(string_hasher("This is sensitive text."))
+✅ Summary
+Hashing is irreversible, fixed‑length, and used for integrity/security (passwords, signatures, indexing).
+Encryption is reversible, variable length, and used for confidentiality (protecting data in transit/storage).
+Best practice: use strong hashing algorithms (SHA‑256), add salts, and understand cracking methods to defend against attacks.

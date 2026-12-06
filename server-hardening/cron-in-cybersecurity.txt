@@ -1,0 +1,86 @@
+CRON
+
+Why Cron Matters in Cybersecurity
+Many security tasks (log reviews, scans, backups, updates) must be repeated regularly.
+
+Doing them manually is slow and error‑prone.
+
+Cron automates these tasks so they run reliably at the right time, even if no one is watching.
+
+ Cron as a Monitoring Tool
+Cron can run scripts at fixed intervals (e.g., every 10 minutes).
+
+Useful for checking logs for suspicious activity like failed logins or strange IP addresses.
+
+Can trigger alerts or responses automatically.
+
+Log Rotation & Storage
+Linux systems generate lots of logs (system, kernel, authentication, etc.).
+
+If not rotated, logs can fill up disk space and cause failures.
+
+Cron can automate log rotation: archive old logs, move them to secure storage, and reset log files with correct permissions.
+
+Scheduled Security Scans
+Cron can schedule tools like:
+
+AIDE (file integrity monitoring)
+
+ClamAV (virus scanning)
+
+Vulnerability scans
+
+Backup checks
+
+Permission audits
+
+This ensures threats are detected early without human intervention.
+
+ Automated Alerts
+Cron scripts can check system health (disk usage, CPU/memory, suspicious files, new accounts).
+
+If something unusual is found, they can email admins or log alerts.
+
+Incident Response
+During attacks, time is critical.
+
+Cron can automate evidence collection: logs, processes, network connections, backups.
+
+Even if attackers try to hide, scheduled monitoring keeps collecting data.
+
+Recovery tasks (restart services, restore permissions) can also be automated.
+
+Cron Basics
+Cron daemon runs jobs in the background.
+
+Jobs are defined in a crontab (cron table).
+
+Syntax:
+
+Code
+* * * * * /path/to/script.sh
+→ minute, hour, day, month, weekday.
+
+Example:
+
+Code
+30 15 * * * /home/user/log_message.sh
+→ runs every day at 3:30 PM.
+
+Foreground vs Background Processes
+Foreground: runs interactively (e.g., ls -la).
+
+Background: runs silently (daemons like cron).
+
+systemd: modern Linux init system that manages processes and services.
+
+ Key Takeaway
+Cron is a lightweight scheduling tool that:
+
+Automates repetitive security tasks.
+
+Helps monitor logs and system health.
+
+Supports incident response and compliance.
+
+Complements bigger monitoring platforms but is essential in resource‑limited environments.

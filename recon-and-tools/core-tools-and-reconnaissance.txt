@@ -1,0 +1,91 @@
+Core Tools & Reconnaissance
+SpiderFoot → OSINT automation, reconnaissance.
+
+Nmap → Host discovery, port scanning, service/version detection, OS detection, aggressive scans, NSE scripts.
+
+Nikto → Web vulnerability scanning.
+
+Nessus → Vulnerability and compliance scanning (layers 6–7).
+
+Burp Suite → Web app testing: proxy, intercept, intruder, repeater, scanner, spider.
+
+📘 Networking & Ports
+Port ranges:
+
+Well‑known (0–1023) → HTTP 80, HTTPS 443, FTP 21, SSH 22, SMTP 25, DNS 53, POP 110, NTP 123.
+
+Registered (1024–49151).
+
+Dynamic/private (49152–65535).
+
+Port states in Nmap: open, closed, filtered, unfiltered, open|filtered, closed|filtered.
+
+🖥️ Exploitation & Privilege Escalation
+Linux Tools:
+
+LinPEAS → privilege escalation checks.
+
+LinEnum → system enumeration.
+
+Linux Exploit Suggester → kernel/package exploit suggestions.
+
+Windows Tools:
+
+WinPEAS → privilege escalation checks.
+
+Windows Exploit Suggester → compares system info with MS vulnerability database.
+
+Manual enumeration with Metasploit modules and exploits (e.g., EternalBlue).
+
+⚡ Metasploit Framework
+Exploits: EternalBlue (exploit/windows/smb/ms17_010_eternalblue).
+
+Payloads:
+
+Singles (self‑contained).
+
+Stagers (establish connection).
+
+Stages (execute further commands).
+
+Payload Types: reverse shells, bind shells, spyware, ransomware, backdoors, rootkits, trojans, etc.
+
+Configuring Payloads:
+
+RHOST → target IP.
+
+LHOST → attacker IP.
+
+LPORT → listening port (e.g., 4444).
+
+Payload → defines post‑exploit action (e.g., reverse shell).
+
+📄 XML & XXE
+XML Basics: declaration, root element, elements, attributes, hierarchy.
+
+Parsing in Python: xml.etree.ElementTree → parse, navigate, extract values/attributes.
+
+XXE Attacks:
+
+Inject external entities (<!ENTITY xxe SYSTEM "file:///etc/passwd">).
+
+Exploit via Burp Suite → intercept, modify, forward.
+
+Impact: file disclosure, SSRF, remote code execution.
+
+Mitigation: disable external entity processing, validate XML input.
+
+🎯 What You Must Master
+Reconnaissance tools → SpiderFoot, Nmap, Nikto, Nessus.
+
+Web app testing → Burp Suite, sqlmap.
+
+Privilege escalation → LinPEAS/LinEnum (Linux), WinPEAS/Exploit Suggester (Windows).
+
+Exploitation → Metasploit (EternalBlue, payloads, RHOST/LHOST/LPORT).
+
+Payloads → understand singles, stagers, stages, and types (reverse shell, ransomware, spyware, etc.).
+
+XML/XXE → structure, parsing, exploitation, mitigation.
+
+Reporting → document scans, exploits, privilege escalation findings, screenshots, and outputs.

@@ -1,0 +1,96 @@
+Linux Basics
+Linux = Operating System (like Windows/macOS, but open‑source and customizable).
+
+Why use it? It’s modular, secure, and runs most of the internet (servers, Android, routers).
+
+Structure:
+
+Kernel → the brain (talks to hardware, manages memory, processes).
+
+Shell → the messenger (takes your commands, passes them to the kernel).
+
+Userland → the apps + libraries (where you live as a user).
+
+⚙️ Processes
+A process = a running program.
+
+Each has a unique PID (process ID).
+
+States:
+
+Running → using CPU right now.
+
+Runnable → waiting for CPU.
+
+Sleep → waiting for something (like input).
+
+Stopped → paused (Ctrl+Z).
+
+Zombie → finished but still hanging around in the process table.
+
+📂 Filesystem
+In Linux, everything is a file:
+
+Your docs → /home
+
+System configs → /etc
+
+Devices → /dev (keyboard, hard drive, even “fake” devices like /dev/null).
+
+You interact with hardware by reading/writing to these “files.”
+
+🔐 Security
+Every file has permissions:
+
+r = read, w = write, x = execute.
+
+Permissions apply to user, group, and others.
+
+Example: -rw-r--r-- means:
+
+User can read/write.
+
+Group can read.
+
+Others can read.
+
+📝 Arguments & I/O
+Programs can take arguments (extra info you pass in).
+
+Example: cp file1 file2 → file1 and file2 are arguments.
+
+Standard streams:
+
+stdin → input (keyboard/file).
+
+stdout → normal output (screen/file).
+
+stderr → error output.
+
+Redirection:
+
+> → send output to a file.
+
+>> → append to a file.
+
+Piping (|) → chain commands (output of one becomes input of another).
+
+🐍 Python Module (your script)
+Goal: mimic cat (print file contents or stdin).
+
+Functions:
+
+std_in() → reads from keyboard/piped input.
+
+infile(file) → reads from a file.
+
+Main logic:
+
+If you run python script.py myfile.txt → calls infile().
+
+If you run python script.py and type stuff → calls std_in().
+
+🚀 Why This Matters
+You’re learning how Linux thinks: everything is a file, processes are managed by the kernel, and streams control input/output.
+
+Your Python script is a hands‑on way to practice those concepts — stdin/stdout/stderr in action.

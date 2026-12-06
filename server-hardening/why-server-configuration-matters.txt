@@ -1,0 +1,102 @@
+1. Why Server Configuration Matters
+Protects systems from cyber threats.
+
+Firewall rules filter traffic; access controls prevent unauthorized access.
+
+Regular patching and vulnerability management reduce risks.
+
+2. Industry Standards
+Know the key frameworks:
+
+NIST Cybersecurity Framework – US best practices.
+
+CIS Benchmarks – prescriptive secure configuration guides.
+
+NCSC & Cyber Essentials – UK government-backed guidance.
+
+PCI DSS – for payment card data.
+
+ISO 27001/27002 – international information security standards.
+
+3. Secure by Design
+Build security into systems from the start.
+
+Use secure coding, authentication, and access controls.
+
+Avoid “bolt-on” security after deployment.
+
+4. Configuration Management
+Managed endpoints (company-controlled devices) are safer than BYOD.
+
+Public-facing services require stricter security.
+
+Tailor controls based on sensitivity of data (e.g., payments vs public info).
+
+5. Threats
+Internal threats: careless employees, insider misuse.
+
+External threats: hackers, phishing, malware.
+
+Defenses: firewalls, strong passwords, disabling unused services, patching, access controls, encryption, monitoring, MFA.
+
+6. Malware Recap
+Viruses: replicate via files/programs.
+
+Ransomware: encrypts files, demands payment.
+
+Trojans: disguised as legitimate software, allow attacker access.
+
+7. Information Security Pillars
+Confidentiality: access controls, encryption.
+
+Integrity: baselines, backups, monitoring.
+
+Availability: redundancy, failover, DoS protection.
+
+8. Secure Defaults
+Default config: basic, often insecure.
+
+Hardened config: disable unnecessary services, stricter controls.
+
+CIS Benchmarking: compare against recommended secure settings.
+
+Tools: Qualys SCA, Nessus.
+
+9. Principles & Strategies
+Zero Trust: trust no one by default; enforce MFA, segmentation.
+
+Least Privilege: users get only what they need (RBAC).
+
+Defense in Depth: multiple layers of security.
+
+Fail Securely: systems fail safely, not catastrophically.
+
+Minimize Attack Surface: remove unnecessary services, patch regularly.
+
+10. Modern Hardening
+Kernel Protection: Secure Boot, TPM checks, lockdown modes.
+
+File Integrity Monitoring: detect tampering (Tripwire, Wazuh).
+
+Secrets Management: store credentials securely (Vault, AWS Secrets Manager).
+
+Behavior-Based Detection: ML tools flag anomalies.
+
+Immutable Servers: replace instead of patching live servers.
+
+Virtualization Security: protect hypervisors, isolate workloads.
+
+Container Security: scan images, enforce non-root execution.
+
+Continuous Monitoring: detect drift, unauthorized changes.
+
+11. Vulnerability Management
+Detection: scanners (Nessus, Qualys).
+
+Analysis: identify trends, prioritize risks.
+
+Remediation: patching, controls, training.
+
+Risk Management: focus on highest-impact vulnerabilities first.
+
+Prevention vs Cure: backups, snapshots, proactive patching.
